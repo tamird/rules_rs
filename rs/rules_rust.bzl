@@ -16,6 +16,7 @@ _patch = tag_class(
 )
 
 def _rules_rust_impl(mctx):
+    # type: (...) -> extension_metadata
     patches = []
     strip_values = set()
 

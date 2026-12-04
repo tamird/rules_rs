@@ -76,6 +76,7 @@ jobs:
             rs/toolchains/declare_bindgen_toolchains.bzl
             rs/toolchains/toolchain_config.bzl
             rs/toolchains/toolchain_utils.bzl
+            rs/rules_rust.bzl
             rs/rules_rust_reexported_extensions.bzl
             rs/rules_rust_prost.bzl
             rs/rules_rust_pyo3.bzl
